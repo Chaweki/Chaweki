@@ -1,130 +1,62 @@
-# Hi, I'm Ahmed Chaouki 👋
+# Ahmed Chaouki Maamri
 
-**Frontend Developer | React & React Native Specialist | Vue & Nuxt Engineer**
+**Frontend Engineer | React · TypeScript · Next.js · Vue.js · Nuxt · React Native**
 
-I build clean, scalable, and fast web & mobile applications. Passionate about creating intuitive user experiences and modern UI systems, I specialize in React, React Native, Vue, and Nuxt — with strong experience collaborating with backend teams and delivering complete solutions.
+I build multilingual SaaS platforms, business applications and interactive web and mobile experiences. I have 4+ years of professional experience.
 
----
+[Portfolio](https://ahmed-chaouki-maamri.vercel.app/en) · [LinkedIn](https://www.linkedin.com/in/ac-maamri/) · [English CV](https://ahmed-chaouki-maamri.vercel.app/cv/ahmed-chaouki-maamri-cv-en.pdf) · [French CV](https://ahmed-chaouki-maamri.vercel.app/cv/ahmed-chaouki-maamri-cv-fr.pdf)
 
-## 🚀 About Me
+## Engineering focus
 
-- ✨ Frontend Developer with **4+ years experience** in web & mobile development
-- 🧩 Skilled in translating complex requirements into elegant interfaces
-- 🔧 Strong problem-solving mindset, especially with legacy code & app optimization
-- 🤝 Experience working directly with clients (Europe, MENA) and managing full project cycles
-- 🔥 Tech I'm most confident with: **React, React Native, TypeScript, Vue.js, Nuxt 3, Laravel integrations**
+- Frontend architecture and reusable components
+- SaaS, ERP and complex business workflows
+- Multilingual applications and RTL interfaces
+- React Native and native Android integration
+- Automated testing and API integration
 
----
+## Selected work
 
-## 🛠️ Tech Stack
+| Project | Engineering contribution |
+| --- | --- |
+| Beenajah | Sole frontend ownership of a production tutoring marketplace |
+| India Mahdavi ERP | React and TypeScript business interfaces for a deployed internal ERP |
+| Altrnativ Secure | Debugging an existing Kotlin VPN module and developing its React Native adapter |
+| Store Manager | Independent catalogue, pricing and approval workflows in development |
+| SantéDom | Bilingual healthcare landing pages delivered for a client |
+| Maison Ondaine | Independent interactive jewelry storefront in development |
+| Valerio Venturi | Author website and WooCommerce catalogue delivered for a client |
+| VetERP | Independent veterinary management SaaS in development |
 
-**Frontend:**
+Explore the detailed case studies on my [portfolio](https://ahmed-chaouki-maamri.vercel.app/en).
 
-- React, React Native, Next.js
-- Vue.js, Nuxt 3
-- TypeScript, JavaScript
-- Redux, Redux Toolkit, Zustand
-- HTML5, CSS3, SCSS, Tailwind
+## Professional experience
 
-**Backend & Tools:**
+- **Freelance Frontend Engineer** — July 2024 – Present (part-time until May 2025; full-time since June 2025)
+- **Frontend Developer — Beenajah** — May 2024 – May 2025
+- **Web & Mobile Developer — White Bay Limited** — July 2022 – June 2024
+- **Freelance Web Developer** — April 2021 – July 2022
 
-- Laravel (API integration)
-- REST APIs
-- Git & GitHub
-- Vite, Webpack
-- Jira, YouTrack, Figma
+## Technical toolkit
 
----
+| Area | Technologies |
+| --- | --- |
+| Frontend | React, Next.js, Vue 3, Nuxt 3, TypeScript, JavaScript |
+| Mobile | React Native, native Android integration |
+| State management | Redux Toolkit, Pinia |
+| Testing | Playwright, Vitest, Jest |
+| UI engineering | Tailwind CSS, SCSS, Storybook, Figma |
+| Integration | REST APIs, Laravel API integration, Git |
 
-## 💼 Professional Experience
+## Education
 
-### 🟦 Beenajah — *Frontend Developer*
+Master's degree in Automation and Systems — Université Kasdi Merbah Ouargla
 
-**May 2024 – Present | Algiers**
+**Graduated top of class — Major de promotion**
 
-- Develop responsive interfaces using **Nuxt 3 & Vue.js**
-- Full responsibility for frontend quality and performance
-- Collaborate with Laravel backend team and designers
-- Improve UX and optimize performance across the platform
+## Availability
 
-### 🟩 White Bay Limited — *Web/Mobile Developer*
+Based in Algeria (UTC+1). Open to international remote positions, relocation to Canada or the UAE, and selected freelance engagements.
 
-**2022 – 2024 | Algiers**
-Built and maintained multiple large-scale applications:
+English · French · Arabic
 
-#### 🔹 Secure VPN App — React Native
-
-- RN app with Swift & Java bridges
-- Debugging, maintenance, QA collaboration
-
-#### 🔹 India Mahdavi ERP — React & TypeScript
-
-- Complete ERP system for a French design agency
-- Redux Toolkit, Styled Components, React Table
-- Delivered high‑quality UI & smooth client communication
-
-#### 🔹 Henkel Jabbabay — React Native
-
-- Modernized legacy RN code
-- Improved performance for major HR event app
-
-#### 🔹 Parcournum Football Academy App — React Native
-
-- Ported full web app to mobile
-- Improved operational efficiency for French training institutes
-
-#### 🔹 Knauf Pro Landing Page — React
-
-- Vite‑powered optimized landing page
-- Connected to mobile app and CMS
-
-### 🟧 Freelance (2021 – 2022)
-
-- FAF Football Federation platform
-- Hotel blog website
-- Civil engineering agency landing page
-
----
-
-## 📂 Featured Projects
-
-🚧 *Coming soon:* I will be uploading improved case studies & repositories.
-
-- **Secure VPN Mobile App** – React Native w/ native bridging
-- **ERP Management System** – React & TypeScript
-- **Parcournum Mobile App** – football academy management
-- **Knauf Pro Loyalty Platform** – React + CMS integration
-- **FAF Federation System** – PHP web app
-
-> *If you'd like to see private code samples, feel free to contact me — some projects are under NDA.*
-
----
-
-## 🎓 Education & Certifications
-
-- Master’s in **Automation & Systems** — Thesis on medical imaging
-- Bachelor’s in Automatic Systems
-- Coursera Specializations:
-  - 🔹 Deep Learning
-  - 🔹 Machine Learning
-
----
-
-## 🌍 Languages
-
-- 🇬🇧 English — Fluent
-- 🇫🇷 French — Fluent
-- 🇩🇿 Arabic — Native
-
----
-
-## 📫 How to reach me
-
-- **Email:** [ahmedchawekimaamri@gmail.com](mailto\:ahmedchawekimaamri@gmail.com)
-- **Phone:** +213 663 55 88 98
-- **GitHub:** github.com/Chaweki
-
----
-
-⭐ If you like my work, don’t hesitate to star my repositories or connect with me!
-
+Contact me through my [portfolio](https://ahmed-chaouki-maamri.vercel.app/en) or [LinkedIn](https://www.linkedin.com/in/ac-maamri/).
