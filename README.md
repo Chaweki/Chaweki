@@ -21,7 +21,7 @@ I build multilingual SaaS platforms, business applications and interactive web a
 | Beenajah | Sole frontend ownership of a production tutoring marketplace |
 | India Mahdavi ERP | React and TypeScript business interfaces for a deployed internal ERP |
 | Altrnativ Secure | Debugging an existing Kotlin VPN module and developing its React Native adapter |
-| Store Manager | Independent catalogue, pricing and approval workflows in development |
+| [Store Manager](https://github.com/Chaweki/store-manager) | Public, multilingual business management showcase featuring exact multi-currency pricing, approval workflows, product lifecycle management, PostgreSQL security and automated testing |
 | SantéDom | Bilingual healthcare landing pages delivered for a client |
 | Maison Ondaine | Independent interactive jewelry storefront in development |
 | Valerio Venturi | Author website and WooCommerce catalogue delivered for a client |
